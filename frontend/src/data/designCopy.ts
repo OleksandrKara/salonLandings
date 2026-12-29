@@ -114,19 +114,18 @@ export interface Review {
 // Exact dates, cross-checked against each reviewer's Square visit. Never reword these, and never run them through terminologize().
 export const REVIEWS: Review[] = [
   {
-    initial: "S",
-    name: "Svetlana Fadeeva",
-    profileImage: asset("/images/reviews/svetlana-fadeeva.jpg"),
-    date: "September 13, 2026",
+    initial: "P",
+    name: "Philicia Phillips",
+    date: "November 24, 2026",
     stars: "★★★★★",
-    text: "Lesya is absolutely wonderful! She's so sweet and professional. Her technique is incredibly clean and precise, and she pays attention to every little detail. If you're looking for a true Russian manicure, this is it! It is Russian manicure at its best. My nails came out absolutely beautiful!",
+    text: "I’ve been going here for over a year and Bayan is the best nail tech for Russian manicure in San Diego. Highly recommend 10 out of 10. The other staffs are amazing too. Place is clean, warm, and welcoming.",
   },
   {
-    initial: "E",
-    name: "Estacy",
-    date: "September 11, 2026",
+    initial: "C",
+    name: "Cheyenne Edwards",
+    date: "September 21, 2026",
     stars: "★★★★★",
-    text: "First Russian manicure and it was amazing! Lesya did such a great job getting every little cuticle and making sure all of my nails were the shape and length I wanted. I can't wait to go back and get a pedicure!!",
+    text: "This Russian pedicure did not disappoint. It was dreamy. My toes have never looked or felt better!",
   },
   {
     initial: "M",
